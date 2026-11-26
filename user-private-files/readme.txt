@@ -1,22 +1,22 @@
-=== User Private Files – Secure File Sharing and Client Portal Plugin ===
+=== Client Portal & Secure File Sharing – User Private Files ===
 Contributors: deepakkite, mrking2201, upfpro
-Tags: file sharing, share documents, client portal, file upload, document library
+Tags: file sharing, document management, client portal, file upload, private files
 Requires at least: 6.0
 Tested up to: 7.1
 Stable tag: 2.2.2
-Requires PHP: 8.2
+Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-A secure file share plugin for WordPress. Securely upload, manage and exchange private documents with site users.
+Secure client portal for WordPress: private folders, client file uploads, sharing, previews and email notifications. No code, any theme.
 
 == Description ==
 
-Create a secure client file sharing portal in WordPress where clients and admin can privately upload, share, manage, and exchange files and documents.
+Create a secure client file sharing portal in WordPress where clients and admin can privately upload, share, manage, and exchange files, documents and folders.
 
-User Private Files gives every user a personal space for file sharing and document management. Let admin and clients upload documents, access files shared with them, organize folders, and exchange files with other users - all from your WordPress website.
+User Private Files turns any WordPress site into a private client portal. Each client gets their own login and their own folders: they upload documents, you upload documents, and neither sees anything that isn't theirs.
 
-Whether you need a client portal, secure file upload, file-sharing system, document portal, or private file manager, User Private Files helps you keep each user's files separate and control who can access them.
+Built for accountants, agencies, law firms, consultants, hospitals, schools, institutions, companies, organizations or any other business looking to create a dedicated client portal to upload, share and manage private files like invoices, contracts, records, agreements, reports, and any other private documents.
 
 **Key Features**
 
@@ -25,7 +25,7 @@ Whether you need a client portal, secure file upload, file-sharing system, docum
 * **Private File Sharing** – Securely share files and folders with specific users and control access.
 * **Document Management** – Organize private files into folders and manage access from one place.
 * **File Management** – Upload, download, move, delete, search, and manage files with ease.
-* **File Notifications** – Notify users when files are uploaded, shared, or updated.
+* **Email Notifications** – Notify users when files are uploaded, shared, or updated.
 * **File Previews & Galleries** – Let users preview supported files and display images in galleries.
 * **Flexible Access Controls** – Control access to files and folders based on users and user roles.
 
@@ -35,10 +35,6 @@ Whether you need a client portal, secure file upload, file-sharing system, docum
 https://www.youtube.com/watch?v=tdwzs-w8EyI
 
 **[All Features List](https://userprivatefiles.com/features/?utm_source=wp-features&utm_medium=wporg)** | **[Documentation](https://userprivatefiles.com/documentation/?utm_source=wp-docs&utm_medium=wporg)** | **[Case Studies](https://userprivatefiles.com/blog/?utm_source=wp-case-study&utm_medium=wporg)** | **[Get PRO Version](https://userprivatefiles.com/pricing/?utm_source=wp-get-pro&utm_medium=wporg)**
-
-== 🔒 Best Client Document Portal plugin for WordPress ==
-User Private Files is the first choice for businesses like agency, accountant, lawyer, consultant, hospital, school, institution, company, organization etc. looking to create a dedicated client portal to upload, manage, share and download private files like invoices, contracts, agreements, reports, and any other private documents.
-
 
 ### 🚀 Check the Demo Here:
 * **[Full Backend Demo](https://backend.userprivatefiles.com/?utm_source=wp-demo-backend&utm_medium=wporg)**
